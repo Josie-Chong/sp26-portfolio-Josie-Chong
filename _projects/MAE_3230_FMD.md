@@ -1,6 +1,6 @@
 ---
 layout: project
-title: "MAE3230: Fluid Mechanical Dissection"
+title: "Fluid Mechanical Dissection"
 description: Project Overlook
 technologies: [CAD, Dissections]
 image: /assets/images/Gears.png
