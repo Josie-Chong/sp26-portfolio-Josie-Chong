@@ -14,8 +14,11 @@ For our project, we plan to explore an aircraft's pitch dynamics and investigate
 
 # Team and Roles
 **Constance Argenson:** lorem ipsum dolor
+
 **Josie Chong:** lorem ipsum dolor
+
 **Lisa Iizuka:** lorem ipsum dolor
+
 **Olivia Polsky:** lorem ipsum dolor
 
 ---
