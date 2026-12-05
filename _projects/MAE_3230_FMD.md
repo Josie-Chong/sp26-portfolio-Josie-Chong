@@ -14,7 +14,7 @@ We were tasked to take apart a portable fan and dissect the fluid mechanical com
 ## Teardown Video
 This video documents the disassembly of the fan.
 
-<iframe width="500" height="281" src="https://youtube.com(https://youtu.be/fBF0usqdl60)" title="MAE3230 Teardown Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<iframe width="500" height="281" src="https://youtu.be/fBF0usqdl60" title="MAE3230 Teardown Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 ---
 
