@@ -216,6 +216,3 @@ Through this project, we modeled aircraft pitch dynamics as a second-order linea
 1. Cornell University MAE 5070 — [Dynamic Stability PDF](https://cornell.edu) & [Lecture Notes](https://cornell.edu)
 2. University of Michigan Control Tutorials for MATLAB & Simulink (CTMS) — [Aircraft Pitch: System Modeling](https://umich.edu) & [Control PID](https://umich.edu)
 3. Cornell University MAE 3260 Lecture Notes
-
-$$T(s) = \frac{\Theta(s)}{\Theta_{\text{ref}}(s)} = \frac{bK_p}{s^2 + (a_1 + bK_d)s + (a_0 + bK_p)}$$
-
