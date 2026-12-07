@@ -23,7 +23,9 @@ This assignment pulls together several topics such as materials selection, fract
 lorem ipsum dolor
 
 ## Questions
-lorem ipsum dolor
+**1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?**
+
+**2. How do the FEM and hand calculated displacements compare? If they differ, why?**
 
 --- 
 
