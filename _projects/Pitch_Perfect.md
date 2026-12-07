@@ -46,6 +46,14 @@ My primary responsibility was the **open-loop analysis**, including transfer fun
 
 ---
 
+## Table of Contents:
+- [System Modeling](#system-modeling)
+- [Open Loop Analysis](#open-loop-analysis)
+- [Feedback Control](#feedback-control)
+- [Disturbance Rejection](#disturbance-rejection)
+
+--- 
+
 # System Modeling
 
 <img src="../../assets/images/Aircraft.png" alt="Aircraft Diagram" width="500">
