@@ -10,6 +10,7 @@ mathjax: true
 # Pitch Perfect: Keeping an Aircraft in Control ⭐
 
 **Topic of Interest:** Aircraft Pitch Dynamics and Control  
+
 **Course:** MAE 3260 — System Dynamics and Control (Cornell University)  
 
 | Student | Task / Role |
@@ -58,7 +59,7 @@ Unless otherwise specified, dynamic variables represent small perturbations from
 | Variable / Parameter | Description | Units |
 | :--- | :--- | :--- |
 | $\theta$ | Aircraft pitch angle | $\text{rad}$ |
-| $\delta_e$ | Elevator deflection angle (**Input**, $u(t)$) | $\text{rad}$ |
+| $\delta_e$ | Elevator deflection angle (**Input:** $u(t)$) | $\text{rad}$ |
 | $q$ | Pitch angular velocity ($\dot{\theta}$) | $\text{rad/s}$ |
 | $\alpha$ | Angle of attack | $\text{rad}$ |
 | $I_{yy}$ | Mass moment of inertia about the pitch axis | $\text{kg}\cdot\text{m}^2$ |
