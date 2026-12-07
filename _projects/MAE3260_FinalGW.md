@@ -15,6 +15,8 @@ image: /assets/images/Gears.png
 </script>
 <script id="MathJax-script" async src="https://jsdelivr.net"></script>
 
+This sentence uses `$` delimiters to show math inline: $\sqrt{3x-1}+(1+x)^2$
+
 # Pitch Perfect: Keeping an Aircraft in Control ⭐
 
 **Topic of Interest:** Aircraft Pitch Dynamics and Control  
