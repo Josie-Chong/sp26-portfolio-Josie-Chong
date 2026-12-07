@@ -4,18 +4,8 @@ title: "Pitch Perfect: Keeping an Aircraft in Control"
 description: Project Overlook
 technologies: [System Analysis, System Modeling]
 image: /assets/images/Gears.png
+mathjax: true
 ---
-<script>
-  window.MathJax = {
-    tex: {
-      inlineMath: [['$', '$'], ['\\(', '\\)']],
-      displayMath: [['$$', '$$'], ['\\[', '\\]']]
-    }
-  };
-</script>
-<script id="MathJax-script" async src="https://jsdelivr.net"></script>
-
-This sentence uses `$` delimiters to show math inline: $\sqrt{3x-1}+(1+x)^2$
 
 # Pitch Perfect: Keeping an Aircraft in Control ⭐
 
