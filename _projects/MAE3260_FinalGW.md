@@ -58,6 +58,8 @@ This project investigates aircraft pitch dynamics and the effects of feedback co
 
 ## System Modeling
 
+<img src="../../assets/images/Aircraft.png" alt="Parts Diagram" width="500">
+
 ### System Variables and Parameters
 Unless otherwise specified, dynamic variables represent small perturbations from the steady, trimmed flight condition.
 
