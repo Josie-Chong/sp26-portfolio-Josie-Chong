@@ -9,4 +9,6 @@ image: /assets/images/Gears.png
 # Topic of Interest
 Aircraft Pitch Dynamics and Control
 
-<a href="/assets/3260report.pdf" type="application/pdf" target="_blank">View PDF</a>
+<object data="/assets/3260report.pdf" width="100%" height="800px" type="application/pdf">
+  <p>Unable to display PDF. <a href="/assets/my_file.pdf">Download it here</a>.</p>
+</object>
