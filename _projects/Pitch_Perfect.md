@@ -46,15 +46,17 @@ My primary responsibility was the **open-loop analysis**, including transfer fun
 
 ---
 
-# 1. System Modeling
+# System Modeling
 
-## 1.1 Aircraft Pitch Dynamics
+<img src="../../assets/images/Aircraft.png" alt="Aircraft Diagram" width="500">
+
+## Aircraft Pitch Dynamics
 
 Aircraft pitch dynamics describe the rotational motion of an aircraft about its lateral axis. Pitch angle, pitch angular velocity, and elevator deflection are the primary variables used to model this motion.
 
 The aircraft is modeled using rotational Newton's second law, relating the net pitching moment about the center of gravity to the aircraft's angular acceleration.
 
-## 1.2 System Variables and Parameters
+## System Variables and Parameters
 
 Unless otherwise specified, the dynamic variables represent small perturbations from the steady, trimmed flight condition.
 
@@ -75,7 +77,7 @@ Unless otherwise specified, the dynamic variables represent small perturbations 
 | $M_q$ | Pitching moment derivative with respect to pitch rate | N·m·s/rad |
 | $M_{\delta_e}$ | Pitching moment derivative with respect to elevator deflection | N·m/rad |
 
-## 1.3 System Input and Output
+## System Input and Output
 
 **Input:** Elevator deflection angle
 
@@ -89,7 +91,7 @@ $$
 y(t)=\theta(t)
 $$
 
-## 1.4 Modeling Assumptions
+## Modeling Assumptions
 
 The following assumptions simplify the aircraft dynamics into a second-order linear system:
 
@@ -106,7 +108,7 @@ $$
 \alpha \approx \theta
 $$
 
-## 1.5 Governing Differential Equations
+## Governing Differential Equations
 
 Starting with Newton's second law for rotational motion:
 
@@ -182,7 +184,7 @@ $$
 }
 $$
 
-## 1.6 State-Space Representation
+## State-Space Representation
 
 The state vector consists of pitch angle and pitch angular velocity:
 
@@ -244,7 +246,7 @@ $$
 
 The output matrix C selects the pitch angle from the state vector, while D is zero because elevator deflection does not instantaneously change the aircraft's pitch angle.
 
-## 1.7 Transfer Function
+## Transfer Function
 
 The transfer function is obtained from the state-space representation using the following relationship:
 
@@ -258,7 +260,7 @@ $$
 
 This transfer function describes the relationship between elevator deflection and the resulting aircraft pitch angle in the Laplace domain.
 
-## 1.8 Model Interpretation
+## Model Interpretation
 
 The resulting model represents aircraft pitch dynamics as a second-order linear system with two state variables: pitch angle ($\theta$) and pitch angular velocity ($q$).
 
@@ -268,9 +270,9 @@ Assuming a constant flight-path angle simplifies the aircraft dynamics while cap
 
 ---
 
-# 2. Open-Loop Analysis
+# Open-Loop Analysis
 
-## 2.1 Open-Loop Transfer Function Derivation
+## Open-Loop Transfer Function Derivation
 
 Starting with the governing equation:
 
@@ -348,7 +350,7 @@ P(s)=
 }
 $$
 
-## 2.2 Natural Frequency, Damping Ratio, and DC Gain
+## Natural Frequency, Damping Ratio, and DC Gain
 
 Comparing the denominator to the standard second-order characteristic equation:
 
@@ -385,7 +387,7 @@ $$
 
 These parameters describe the aircraft's natural oscillation frequency, damping characteristics, and steady-state response to a constant elevator input.
 
-## 2.3 Parameter Characterization and Sign Convention
+## Parameter Characterization and Sign Convention
 
 For a conventional, statically stable fixed-wing aircraft in steady cruise:
 
@@ -396,7 +398,7 @@ For a conventional, statically stable fixed-wing aircraft in steady cruise:
 
 These sign conventions determine the coefficients of the characteristic equation and influence the resulting aircraft response.
 
-## 2.4 Open-Loop Stability Analysis
+## Open-Loop Stability Analysis
 
 The poles of the open-loop system are the roots of the characteristic polynomial:
 
@@ -436,7 +438,7 @@ $$
 
 Therefore, all poles lie on the open left half of the complex plane, and the system is **asymptotically stable**.
 
-## 2.5 Step and Frequency Response
+## Step and Frequency Response
 
 For a step elevator input:
 
@@ -498,7 +500,7 @@ A lightly damped aircraft with a damping ratio below approximately 0.1 can exhib
 
 This demonstrates how damping ratio affects the aircraft's response to oscillatory inputs and how lightly damped systems can amplify inputs near their natural frequency.
 
-## 2.6 Transient Response
+## Transient Response
 
 For an underdamped second-order system, the transient response can be characterized using rise time, settling time, and maximum overshoot.
 
@@ -552,7 +554,7 @@ $$
 
 Increasing the magnitude of the negative pitch damping derivative reduces overshoot. Increasing the magnitude of $M_\alpha$ without a corresponding increase in damping ratio can increase overshoot.
 
-## 2.7 Steady-State Response
+## Steady-State Response
 
 For a step elevator input:
 
@@ -589,13 +591,14 @@ The step input produces a finite steady-state gain $K$.
 
 ---
 
-# 3. Feedback Control
+# Feedback Control
 
 A PD controller uses pitch angle and pitch rate feedback to regulate the aircraft's pitch response.
 
 Although the open-loop system is stable, feedback control can improve reference tracking, transient response, and disturbance rejection.
 
-## 3.1 Block Diagram
+## Block Diagram
+<img src="../../assets/images/Block.png" alt="Block Diagram" width="500">
 
 The feedback control system consists of an outer pitch-angle loop and an inner pitch-rate feedback loop.
 
@@ -633,7 +636,7 @@ Where:
 
 The proportional term adjusts the aircraft's response to pitch-angle error, while the derivative term provides additional damping through pitch-rate feedback.
 
-## 3.2 Closed-Loop Transfer Function
+## Closed-Loop Transfer Function
 
 The aircraft transfer function can be written in the standard second-order form:
 
@@ -674,7 +677,7 @@ $$
 
 Since $b$ is negative under the chosen elevator deflection convention, negative controller gains are selected to increase effective stiffness and damping.
 
-## 3.3 Steady-State Error
+## Steady-State Error
 
 For a constant reference input and no disturbance, assuming closed-loop stability, the steady-state closed-loop gain is:
 
@@ -714,7 +717,7 @@ $$
 
 Increasing $bK_p$ reduces steady-state tracking error, but PD control cannot eliminate it completely.
 
-## 3.4 Proportional Control ($K_d=0$)
+## Proportional Control ($K_d=0$)
 
 When derivative gain is zero, the controller becomes a proportional-only controller.
 
@@ -759,7 +762,7 @@ Proportional control increases effective pitch stiffness and reduces steady-stat
 
 However, it does not directly increase damping, so greater proportional action may increase overshoot.
 
-## 3.5 Proportional-Derivative (PD) Control
+## Proportional-Derivative (PD) Control
 
 Adding derivative control provides another way to adjust the system's transient response.
 
@@ -809,7 +812,7 @@ The derivative term provides additional damping, allowing the system's transient
 
 ---
 
-# 4. Disturbance Rejection
+# Disturbance Rejection
 
 This section investigates how well the aircraft maintains its pitch angle when an external disturbance pushes it away from its desired position.
 
@@ -825,7 +828,7 @@ $$
 
 The disturbance is modeled as a step input that switches on at $t=0$, with the reference pitch angle held at zero so that any pitch motion is caused by the disturbance alone.
 
-## 4.1 Disturbance Response
+## Disturbance Response
 
 The PD controller uses pitch angle and pitch rate feedback to regulate the aircraft's pitch response.
 
@@ -860,7 +863,7 @@ $$
 }
 $$
 
-## 4.2 Effect of Controller Gains
+## Effect of Controller Gains
 
 Feedback reduces the steady-state pitch offset caused by an external disturbance.
 
@@ -878,7 +881,7 @@ Therefore, a PD controller can reduce the steady-state effects of an external di
 
 ---
 
-# 5. Conclusion
+# Conclusion
 
 Through this project, we modeled aircraft pitch dynamics as a second-order linear system and investigated its response under different control strategies.
 
@@ -892,7 +895,7 @@ The project demonstrated how mathematical modeling, differential equations, tran
 
 ---
 
-# 6. References
+# References
 
 1. Cornell University, MAE 5070. [Dynamic Stability](https://courses.cit.cornell.edu/mae5070/DynamicStability.pdf)
 
