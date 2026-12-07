@@ -1,10 +1,9 @@
-
 ---
 layout: project
 title: "Pitch Perfect: Keeping an Aircraft in Control"
+description: Project Overlook
+technologies: [System Analysis, System Modeling]
 image: /assets/images/Gears.png
-imagealt: "Aircraft pitch dynamics and control system diagram"
-technologies:[System Analysis, System Modeling]
 ---
 
 ## Project Overview
