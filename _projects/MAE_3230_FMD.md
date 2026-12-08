@@ -24,9 +24,13 @@ Josie Chong, Lisa Iizuka, Labhya Mehta, and Olivia Mei
 
 ## Roles:
 **Lisa:** wrote the first draft of the script for the analysis video, explained rotational speed relations
+
 **Labhya:** CAD reconstruction of the fan, explained control volume and streamline
+
 **Olivia:** carried out calculations for analysis, created graphs for analysis, explained power and efficiency
+
 **Whole Team:** hands-on disassembly, disassembly documentation (pictures and videos), script development
+
 
 **My Role:** I was responsible for developing the quasi one-dimensional control volume conservation of mass model and collaborated in drafting the technical script for the video. I also created the audio/visual storyboard outline and edited the final videos. 
 
