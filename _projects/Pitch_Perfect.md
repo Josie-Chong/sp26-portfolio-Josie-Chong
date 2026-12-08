@@ -6,9 +6,7 @@ technologies: [System Analysis, System Modeling]
 image: /assets/images/Gears.png
 ---
 
-# Pitch Perfect: Keeping an Aircraft in Control
-
-**Topic of Interest:** Aircraft Pitch Dynamics and Control
+## Topic of Interest: Aircraft Pitch Dynamics and Control
 
 ## Abstract
 
