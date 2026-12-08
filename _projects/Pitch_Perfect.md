@@ -6,7 +6,8 @@ technologies: [System Analysis, System Modeling]
 image: /assets/images/Gears.png
 ---
 
-## Topic of Interest: Aircraft Pitch Dynamics and Control
+## Topic of Interest: 
+Aircraft Pitch Dynamics and Control
 
 ## Abstract
 
