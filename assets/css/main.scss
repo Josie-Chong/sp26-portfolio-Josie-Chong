@@ -8,3 +8,26 @@ $color_scheme: '{{ site.color_scheme }}';
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Merriweather:wght@400;700&display=swap');
 @import "custom";
 
+/* Force visible borders on all project tables */
+main table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    border: 1px solid #999 !important;
+    margin: 20px 0 !important;
+}
+
+main table th,
+main table td {
+    border: 1px solid #999 !important;
+    padding: 10px 14px !important;
+    text-align: left;
+}
+
+main table th {
+    background-color: #eeeeee !important;
+    font-weight: bold;
+}
+
+main table tr:nth-child(even) {
+    background-color: #f8f8f8;
+}
