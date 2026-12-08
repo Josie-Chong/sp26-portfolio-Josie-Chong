@@ -22,10 +22,36 @@ This assignment pulls together several topics such as materials selection, fract
 The baseline design is a uniform M42 tool-steel bar with length L = 16in, width h = 0.45in, and thickness b = 0.50in. The user applies a sideways torque $P=\frac{T}{L}$ at the load point shown below. 
 
 <img src="../../assets/images/WrenchSketch.png" alt="Sketch of Wrench" width="500">
+Figure 1. Sketch of torque wrench and applied torque from MAE 3270, Fall 2026, Last HW, Design Project.
 
 ## 1.2 Results
 ### 1.2.1 Hand Calculations
-The baseline design was analyzed using a MATLAB script along with the analytical equations from Homeworks 11, 12, and 13. The wrench handle was modeled as a cantilever beam subjected to a lateral force of $P=\frac{600in*lbf}{16in}=37.5lbf$
+The baseline design was analyzed using a MATLAB script along with the analytical equations from Homeworks 11, 12, and 13. The wrench handle was modeled as a cantilever beam subjected to a lateral force of $P=\frac{600\test{in-lbf}}{16\text{in}}=37.5lbf$
+
+**Baseline Design Parameters:**
+| Parameter | Value |
+| :--- | ---: |
+| Material | M42 Steel |
+| Rated torque | 600 in-lbf |
+| Length, L | 16 in |
+| Width, h | 0.45 in |
+| Thickness, b | 0.50 in |
+| Young's modulus | 32 Msi |
+| Ultimate tensile strength | 370 ksi |
+| Fracture toughness | 15 ksi√in |
+| Fatigue strength | 150 ksi |
+| Assumed crack depth | 0.04 in |
+
+**Hand Calculation Results:**
+| Metric | Hand Calculation | Design Requirement | Pass or Fail |
+| :--- | :---: | :---: | ---:|
+| **Maximum Normal Stress** | 35.56 ksi | N/A | N/A |
+| **Load Point Deflection** | 0.421 in | $\ge 1.0\text{ in}$ | Fail |
+| **Safety Factor - Strength** | 10.41 | $\ge 2.0$ | Pass |
+| **Safety Factor - Fracture** | 1.02 | $\ge 2.0$ | Fail |
+| **Safety Factor - Fatigue** | 4.22 | $\ge 1.5$ | Pass |
+| **Weight** | 1.04 lb | N/A | N/A |
+| **Cost** | $6.26 | N/A | N/A | 
 
 ## Questions
 **1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?**
