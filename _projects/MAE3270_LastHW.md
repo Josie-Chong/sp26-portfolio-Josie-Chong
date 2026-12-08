@@ -53,6 +53,25 @@ The baseline design was analyzed using a MATLAB script along with the analytical
 | **Weight** | 1.04 lb | N/A | N/A |
 | **Cost** | $6.26 | N/A | N/A | 
 
+**The baseline design fails two metrics**, it is too stiff and too brittle. 
+
+### 1.2.2 FEM Analysis
+Using baseline design CAD geometry and M42 Steel material properties, a static structural analysis was performed through ANSYS Mechanical. A fixed support was created at the wrench head and the force of 37.5lbf was applied to the free end of the wrench handle. The results for total deformation and normal stress in the z-direction were collected. 
+
+**Total Deformation:**
+<img src="../../assets/images/Deformation.png" alt="Total Deformation" width="500">
+Figure 2. Total deformation distribution for the baseline design
+
+**Normal Stress:**
+<img src="../../assets/images/Normal-Stress-full.png" alt="Full Normal Stress" width="500">
+Figure 3. Normal stress in the z-direction for the baseline design
+
+<img src="../../assets/images/WrenchSketch.png" alt="Sketch of Wrench" width="500">
+Figure 4. Zoomed in capture of the normal stress in the z-direction for the baseline design
+
+The results are as follows:
+
+
 ## Questions
 **1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?**
 
