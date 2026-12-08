@@ -18,9 +18,12 @@ This assignment pulls together several topics such as materials selection, fract
 ---
 
 # The Baseline Design
+The baseline design is a uniform M42 tool-steel bar with length L = 16in, width h = 0.45in, and thickness b = 0.50in. The user applies a sideways torque $P=\frac{T}{L} at the load point shown below. 
+
+<img src="../../assets/images/Aircraft.png" alt="Aircraft Diagram" width="500">
+
 
 ## Results
-lorem ipsum dolor
 
 ## Questions
 **1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?**
