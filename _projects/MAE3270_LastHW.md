@@ -66,7 +66,7 @@ The baseline design was analyzed using a MATLAB script along with the analytical
 **The baseline design fails two metrics**, it is too stiff and too brittle. 
 
 ### 1.2.2 FEM Analysis
-Using baseline design CAD geometry and M42 Steel material properties, a static structural analysis was performed through ANSYS Mechanical. A fixed support was created at the wrench head and the force of 37.5lbf was applied to the free end of the wrench handle. The results for total deformation and normal stress in the z-direction were collected. 
+Using baseline design CAD geometry and M42 Steel material properties, a static structural analysis was performed through ANSYS Mechanical. A fixed support was created at the wrench head and the force of 37.5lbf was applied to the free end of the wrench handle. The results for total deformation and normal stress in the z-direction at a node near the head were collected. 
 
 **Total Deformation:**
 <img src="../../assets/images/Deformation.png" alt="Total Deformation" width="500">
