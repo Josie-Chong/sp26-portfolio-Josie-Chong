@@ -12,10 +12,10 @@ We were tasked to take apart a portable fan and dissect the fluid mechanical com
 ---
 
 ## Table of Contents
-- [The Team](##the-team)
-- [Teardown Video](##teardown-video)
-- [Fluid Mechanical Dissection Video](##fluid-mechanical-dissection)
-- [What I Learned](##what-i-learned)
+- [The Team](#the-team)
+- [Teardown Video](#teardown-video)
+- [Fluid Mechanical Dissection Video](#fluid-mechanical-dissection)
+- [What I Learned](#what-i-learned)
 
 ---
 
