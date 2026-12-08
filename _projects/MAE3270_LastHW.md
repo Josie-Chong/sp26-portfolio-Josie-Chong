@@ -29,6 +29,7 @@ Figure 1. Sketch of torque wrench and applied torque from MAE 3270, Fall 2026, L
 The baseline design was analyzed using a MATLAB script along with the analytical equations from Homeworks 11, 12, and 13. The wrench handle was modeled as a cantilever beam subjected to a lateral force of $P=\frac{600\text{in-lbf}}{16\text{in}}=37.5\text{lbf}$
 
 **Baseline Design Parameters:**
+
 | Parameter | Value |
 | :--- | ---: |
 | Material | M42 Steel |
@@ -43,6 +44,7 @@ The baseline design was analyzed using a MATLAB script along with the analytical
 | Assumed crack depth | 0.04 in |
 
 **Hand Calculation Results:**
+
 | Metric | Hand Calculation | Design Requirement | Pass or Fail |
 | :--- | :---: | :---: | ---:|
 | **Maximum Normal Stress** | 35.56 ksi | N/A | N/A |
