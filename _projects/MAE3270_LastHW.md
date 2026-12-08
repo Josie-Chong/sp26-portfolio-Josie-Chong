@@ -25,7 +25,7 @@ The baseline design is a uniform M42 tool-steel bar with length L = 16in, width 
 
 ## 1.2 Results
 ### 1.2.1 Hand Calculations
-The baseline design was analyzed using a MATLAB script along with the analytical equations from Homeworks 11, 12, and 13. The wrench handle was modeled as a cantilever beam subjected to a lateral force of $P=\frac{600in-lbf}{16in}=37.5lbf$
+The baseline design was analyzed using a MATLAB script along with the analytical equations from Homeworks 11, 12, and 13. The wrench handle was modeled as a cantilever beam subjected to a lateral force of $P=\frac{600in*lbf}{16in}=37.5lbf$
 
 ## Questions
 **1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?**
