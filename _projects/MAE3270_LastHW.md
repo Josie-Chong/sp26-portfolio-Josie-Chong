@@ -94,19 +94,36 @@ These results corroborate the hand calculation results and confirm that the base
 | **Nominal Bending Stress** | 35.56 ksi | 35.511 ksi | -0.14% |
 | **Load Point Deflection** | 0.421 in | 0.4667 in | +10.9% |
 
-The maximum normal stress anywhere in the ANSYS FEM model **$2.7$ times higher** than the hand-calculated maximum bending stress. However, slightly away from the square drive along the outer edge of the handle, the FEM normal stress is $35.51\text{ksi}$, which matches the analytical beam equation within $0.14\%$. 
+The maximum normal stress anywhere in the ANSYS FEM model **2.7 times higher** than the hand-calculated maximum bending stress. However, slightly away from the square drive along the outer edge of the handle, the FEM normal stress is 35.51ksi, which matches the analytical beam equation within 0.14%. 
 
 They differ at the maximum location because the 1D hand calculation assumes a uniform rectangular cross-section with an idealized rigid support and neglects local geometric discontinuities. In the 3D FEM model, the sharp $90^\circ$ re-entrant corner where the $3/8\text{ n}$ square drive meets the flat handle creates a severe geometric stress concentration, locally amplifying the axial normal stress.
 
 **2. How do the FEM and hand calculated displacements compare? If they differ, why?**
 
-The FEM load-point deflection ($0.467\text{ in}$) is approximately **$10.9\%$ ($0.046\text{ in}$) higher** than the hand-calculated deflection ($0.421\text{ in}$). 
+The FEM load-point deflection is approximately **10.9% higher** than the hand-calculated deflection. 
 
 This difference occurs because the hand calculation models only pure Euler–Bernoulli bending of a cantilever clamped rigidly at the root of the handle. In the 3D ANSYS model, the boundary condition clamps only the upper $0.4\text{in}$ of the square drive (leaving a $0.1\text{in}$ un-clamped neck), allowing the drive itself to twist in torsion and bend/shear under the $600\text{in-lbf}$ torque. This added support compliance—combined with transverse shear deformation in the handle—produces the slightly larger tip deflection.
 
 --- 
 
-# My Design
+# 2. My Design
+## 2.1 Context 
+The baseline design was then modified to meet all the requirements. MATLAB was used to iterate the handle dimensions and Granta EduPack Level 3 was used to evaluate alternative materials.
+
+The baseline design failed deflection requirement and fracture toughness requirement. Since the deflection can be written in terms of the stress:
+
+$$
+\delta=\frac{2\sigmaL^{2}}{3Eh}
+$$
+
+We can modify the design to meet requirements in 4 different ways:
+
+- **Find a material with a high strength-to-modulus ratio:** a lower Young's modulus lets the bar bend easily, while high yield and fatigue strengths prevent failure.
+- **Find a material with a high fracture toughness:** a high $K_{IC}$ is required to handle operating bending stress
+- **Taper the handle width along L:** bending moment drops linearly from 600in-lbf to 0 at the load point, thus there is more deflection and as a result there is also less weight and cost
+- **Optimize the cross section aspect ratio:** (b>h) since with small h, deflection increases and with large b, bending stress comes down to a safe level
+
+
 
 ## Results
 lorem ipsum dolor
