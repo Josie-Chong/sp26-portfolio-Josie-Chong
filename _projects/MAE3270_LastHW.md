@@ -22,6 +22,7 @@ This assignment pulls together several topics such as materials selection, fract
 The baseline design is a uniform M42 tool-steel bar with length L = 16in, width h = 0.45in, and thickness b = 0.50in. The user applies a sideways torque $P=\frac{T}{L}$ at the load point shown below. 
 
 <img src="../../assets/images/WrenchSketch.png" alt="Sketch of Wrench" width="500">
+
 Figure 1. Sketch of torque wrench and applied torque from MAE 3270, Fall 2026, Last HW, Design Project.
 
 ## 1.2 Results
@@ -62,13 +63,16 @@ Using baseline design CAD geometry and M42 Steel material properties, a static s
 
 **Total Deformation:**
 <img src="../../assets/images/Deformation.png" alt="Total Deformation" width="500">
+
 Figure 2. Total deformation distribution for the baseline design
 
 **Normal Stress:**
 <img src="../../assets/images/Normal-Stress-full.png" alt="Full Normal Stress" width="500">
+
 Figure 3. Normal stress in the z-direction for the baseline design
 
-<img src="../../assets/images/WrenchSketch.png" alt="Sketch of Wrench" width="500">
+<img src="../../assets/images/Normal-Stress.png" alt="Zoomed in Normal Stress" width="500">
+
 Figure 4. Zoomed in capture of the normal stress in the z-direction for the baseline design
 
 The results are as follows:
