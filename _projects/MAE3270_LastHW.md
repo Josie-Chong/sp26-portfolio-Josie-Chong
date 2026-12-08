@@ -44,6 +44,13 @@ The baseline design was analyzed using a MATLAB script along with the analytical
 | Fatigue strength | 150 ksi |
 | Assumed crack depth | 0.04 in |
 
+| Student | Task / Role |
+| :--- | :--- |
+| **Constance Argenson** | Feedback Control |
+| **Josie Chong** | Open-Loop Analysis |
+| **Lisa Iizuka** | System Modeling |
+| **Olivia Polsky** | Disturbance Rejection |
+
 **Hand Calculation Results:**
 
 | Metric | Hand Calculation | Design Requirement | Pass or Fail |
