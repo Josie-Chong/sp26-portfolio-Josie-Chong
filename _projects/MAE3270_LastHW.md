@@ -32,7 +32,7 @@ The baseline design was analyzed using a MATLAB script along with the analytical
 **Baseline Design Parameters:**
 
 | Parameter | Value |
-| :--- | ---: |
+| :--- | :---: |
 | Material | M42 Steel |
 | Rated torque | 600 in-lbf |
 | Length, L | 16 in |
@@ -44,17 +44,10 @@ The baseline design was analyzed using a MATLAB script along with the analytical
 | Fatigue strength | 150 ksi |
 | Assumed crack depth | 0.04 in |
 
-| Student | Task / Role |
-| :--- | :--- |
-| **Constance Argenson** | Feedback Control |
-| **Josie Chong** | Open-Loop Analysis |
-| **Lisa Iizuka** | System Modeling |
-| **Olivia Polsky** | Disturbance Rejection |
-
 **Hand Calculation Results:**
 
 | Metric | Hand Calculation | Design Requirement | Pass or Fail |
-| :--- | :---: | :---: | ---:|
+| :--- | :---: | :---: | :---:|
 | **Maximum Normal Stress** | 35.56 ksi | N/A | N/A |
 | **Load Point Deflection** | 0.421 in | $\ge 1.0\text{ in}$ | Fail |
 | **Safety Factor - Strength** | 10.41 | $\ge 2.0$ | Pass |
@@ -76,19 +69,40 @@ Figure 2. Total deformation distribution for the baseline design
 **Normal Stress:**
 <img src="../../assets/images/Normal-Stress-full.png" alt="Full Normal Stress" width="500">
 
-Figure 3. Normal stress in the z-direction for the baseline design
+Figure 3. Normal stress in the z-direction for the baseline design.
 
 <img src="../../assets/images/Normal-Stress.png" alt="Zoomed in Normal Stress" width="500">
 
-Figure 4. Zoomed in capture of the normal stress in the z-direction for the baseline design
+Figure 4. Zoomed in capture of the normal stress in the z-direction for the baseline design at a single node.
 
-The results are as follows:
+**The results are as follows:**
 
+| Metric | ANSYS FEM Result | 
+| :--- | :---: |
+| **Maximum Normal Stress** | 96.156 ksi |
+| **Nominal Bending Stress** | 35.511 ksi | 
+| **Load Point Deflection** | 0.4667 in | 
 
-## Questions
+These results corroborate the hand calculation results and confirm that the baseline design fails two requirements.
+
+## 1.3 Questions
 **1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?**
 
+| Metric | Hand Calculation | ANSYS FEM Result | Percent Difference |
+| :--- | :---: | :---: | :---:|
+| **Maximum Normal Stress** | 35.56 ksi | 96.156 ksi | +170% |
+| **Nominal Bending Stress** | 35.56 ksi | 35.511 ksi | -0.14% |
+| **Load Point Deflection** | 0.421 in | 0.4667 in | +10.9% |
+
+The maximum normal stress anywhere in the ANSYS FEM model **$2.7$ times higher** than the hand-calculated maximum bending stress. However, slightly away from the square drive along the outer edge of the handle, the FEM normal stress is $35.51\text{ksi}$, which matches the analytical beam equation within $0.14\%$. 
+
+They differ at the maximum location because the 1D hand calculation assumes a uniform rectangular cross-section with an idealized rigid support and neglects local geometric discontinuities. In the 3D FEM model, the sharp $90^\circ$ re-entrant corner where the $3/8\text{ n}$ square drive meets the flat handle creates a severe geometric stress concentration, locally amplifying the axial normal stress.
+
 **2. How do the FEM and hand calculated displacements compare? If they differ, why?**
+
+The FEM load-point deflection ($0.467\text{ in}$) is approximately **$10.9\%$ ($0.046\text{ in}$) higher** than the hand-calculated deflection ($0.421\text{ in}$). 
+
+This difference occurs because the hand calculation models only pure Euler–Bernoulli bending of a cantilever clamped rigidly at the root of the handle. In the 3D ANSYS model, the boundary condition clamps only the upper $0.4\text{in}$ of the square drive (leaving a $0.1\text{in}$ un-clamped neck), allowing the drive itself to twist in torsion and bend/shear under the $600\text{in-lbf}$ torque. This added support compliance—combined with transverse shear deformation in the handle—produces the slightly larger tip deflection.
 
 --- 
 
