@@ -26,7 +26,7 @@ Figure 1. Sketch of torque wrench and applied torque from MAE 3270, Fall 2026, L
 
 ## 1.2 Results
 ### 1.2.1 Hand Calculations
-The baseline design was analyzed using a MATLAB script along with the analytical equations from Homeworks 11, 12, and 13. The wrench handle was modeled as a cantilever beam subjected to a lateral force of $P=\frac{600\test{in-lbf}}{16\text{in}}=37.5lbf$
+The baseline design was analyzed using a MATLAB script along with the analytical equations from Homeworks 11, 12, and 13. The wrench handle was modeled as a cantilever beam subjected to a lateral force of $P=\frac{600\text{in-lbf}}{16\text{in}}=37.5lbf$
 
 **Baseline Design Parameters:**
 | Parameter | Value |
