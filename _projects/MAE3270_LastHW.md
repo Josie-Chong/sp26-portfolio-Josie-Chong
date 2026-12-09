@@ -12,8 +12,16 @@ This assignment pulls together several topics such as materials selection, fract
 ---
 
 ## Contents
-- [1. The Baseline Design](#1.-the-baseline-design)
-- [2. My Design](#2.-my-design)
+- [1. The Baseline Design](#1-the-baseline-design)
+ - [1.1 Context](#11-context)
+ - [1.2 Results](#12-results)
+ - [1.3 Questions](#13-questions)
+- [2. My Design](#2-my-design)
+ - [2.1 Context](#21-context)
+ - [2.2 Material Selection](#22-material-selection)
+ - [2.3 CAD Model](#23-cad-model)
+ - [2.4 Results](#24-results)
+ - [2.5 Reflection](#25-reflection)
 
 ---
 
@@ -226,7 +234,6 @@ Based on a total volume of 6.44$\text{ in}^3$ and a density of 0.283$\text{ lb/i
 | Recyclability | Fully recyclable | 
 | Machinability | Fair |
 | Corrosion resistance | excellent in fresh water (no plating required) |
-
 
 
 ## 2.5 Reflection
