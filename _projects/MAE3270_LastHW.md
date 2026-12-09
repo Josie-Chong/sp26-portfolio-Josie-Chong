@@ -64,7 +64,7 @@ Using baseline design CAD geometry and M42 Steel material properties, a static s
 **Total Deformation:**
 <img src="../../assets/images/Deformation.png" alt="Total Deformation" width="600">
 
-Figure 2. Total deformation distribution for the baseline design
+Figure 2. Total deformation distribution for the baseline design.
 
 **Normal Stress:**
 <img src="../../assets/images/Normal-Stress-full.png" alt="Full Normal Stress" width="600">
@@ -138,31 +138,107 @@ The material 17-4PH H1025 Stainless Steel was selected. The material's propertie
 
 17-4PH H1025 Stainless Steel provides over six times higher fracture toughness, high yield and fatigue strength, and inherent corrosion resistance without requiring external plating.
 
-## 2.4 CAD Model
-A CAD model of the redesigned torque wrench was created with the following new parameters:
+## 2.3 CAD Model
+A CAD model of the redesigned torque wrench was created with the following new dimensions:
+
+<img src="../../assets/images/WrenchCADDimensions.png" alt="CAD Model Dimensions" width="600">
+
+Figure 5. Dimensions of the CAD model of the redesigned wrench.
+
+**CAD Model:**
+<img src="../../assets/images/WrenchCAD.png" alt="CAD Model" width="600">
+
+Figure 6. CAD Model developed in Autodesk Fusion for redesigned torque wrench.
+
+## 2.4 Results
+### 2.4.1 Hand Calculations for Redesigned Model
+The redesigned wrench was analyzed using a MATLAB script along with the analytical equations from Homeworks 11, 12, and 13. The wrench handle was modeled as a cantilever beam subjected to a lateral force of $P=\frac{600\text{in-lbf}}{24\text{in}}=25\text{lbf}$
+
+**Redesign Parameters:**
 
 | Parameter | Value |
 | :--- | :---: |
+| Material | 17-4PH Stainless Steel |
+| Rated torque | 600 in-lbf |
 | Length, L | 24 in |
-| Width, h | 0.45 in |
-| Thickness, b | 0.50 in |
+| Width, h | 0.40 in |
+| Thickness, b | 0.65 in |
+| Young's modulus | 29.3 Msi |
+| Poisson's ratio | 0.275 |
+| Ultimate tensile strength | 143 ksi |
+| Fracture toughness | 90.2 ksi√in |
+| Fatigue strength | 65.7 ksi |
+| Assumed crack depth | 0.04 in |
 
-**CAD Model:**
-<img src="../../assets/images/CAD.png" alt="CAD Model" width="600">
+**Hand Calculation Results:**
 
-Figure 5. CAD Model developed in Autodesk Fusion for redesigned torque wrench
+| Metric | Hand Calculation | Design Requirement | Pass or Fail |
+| :--- | :---: | :---: | :---:|
+| **Maximum Normal Stress** | 34.62 ksi | N/A | N/A |
+| **Load Point Deflection** | 1.134 in | $\ge 1.0\text{ in}$ | Pass |
+| **Safety Factor - Strength** | 4.13 | $\ge 2.0$ | Pass |
+| **Safety Factor - Fracture** | 6.21 | $\ge 2.0$ | Pass |
+| **Safety Factor - Fatigue** | 1.90 | $\ge 1.5$ | Pass |
+| **Weight** | 1.82 lb | N/A | N/A |
+| **Cost** | $5.80 | N/A | N/A | 
+
+### 2.4.2 FEM Analysis
+Using the redesigned CAD geometry and M42 Steel material properties, a static structural analysis was performed through ANSYS Mechanical. A fixed support was created at the wrench head and the force of 37.5lbf was applied to the free end of the wrench handle. The results for total deformation and normal stress in the z-direction at a node near the head were collected. 
+
+**Boundary Conditions and Loads Diagram:**
+<img src="../../assets/images/WrenchBC.png" alt="Boundary Conditions and Loading" width="600">
+
+Figure 7. Boundary Conditions and Loading where A is the support on the drive head and B is the 25lbf applied on the end of the wrench handle.
+
+**Total Deformation:**
+<img src="../../assets/images/WrenchDeformation.png" alt="Total Deformation" width="600">
+
+Figure 8. Total deformation distribution for the redesign.
+
+**Normal Stress:**
+<img src="../../assets/images/WrenchNStress.png" alt="Full Normal Stress" width="600">
+
+Figure 9. Normal stress in the z-direction for the redesign.
+
+<img src="../../assets/images/WrenchNStressZoom.png" alt="Zoomed in Normal Stress" width="600">
+
+Figure 10. Zoomed in capture of the normal stress in the z-direction for the redesign at a single node.
+
+**The results are as follows:**
+
+| Metric | ANSYS FEM Result | 
+| :--- | :---: |
+| **Maximum Normal Stress** | 75.70 ksi |
+| **Nominal Bending Stress** | 35.17 ksi | 
+| **Load Point Deflection** | 1.201 in | 
+
+These results confirm that the baseline design pass all the requirements.
+
+### 2.4.3 Weight, Cost, and Sustainability
+Based on a total volume of 6.44$\text{ in}^3$ and a density of 0.283$\text{ lb/in}^3$, the redesigned wrench weighs 1.82$\text{ lb}$ and costs $5.80 in raw material which reduces material cost by 7.3% compared to the $6.26 M42 Steel baseline despite its longer lever arm.
+
+**Summary of Sustainability:**
+| Factor | Result |
+| :--- | :---: |
+| Total weight | 1.82 lb |
+| Raw material cost | $5.80 | 
+| Recyclability | Fully recyclable | 
+| Machinability | Fair |
+| Corrosion resistance | excellent in fresh water (no plating required) |
 
 
 
+## 2.5 Reflection
+**What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?**
+For commercial production, safety and ergonomics would require chamfering the sharp bar edges, adding an ergonomic non-slip grip at the load point, and including a calibrated deflection scale and socket detent ball so users can safely read applied torque. Environmentally and aesthetically, choosing stainless steel avoids toxic electroplating baths while requiring evaluation of heat-treatment energy, recyclable grip attachment, and a durable bead-blasted or brushed finish with laser-etched markings.
 
+**What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?**
+Fully designing and manufacturing this wrench would require familiarity with governing torque-tool standards for calibration accuracy, overload proof-testing, and fatigue durability. On the engineering side, I would need skills in Geometric Dimensioning and Tolerancing for the 3/8-inch square drive, combined bending-torsion stress analysis, and surface-finish specification to prevent fatigue crack initiation. Finally, bringing the part to production requires Design for Manufacturability, CNC fixturing and toolpath planning for slender bars, heat-treatment distortion control, and activity-based cost modeling.
 
-## 2.5 Results
-### 2.5.1 Hand Calculations for Redesigned Model
-The redesigned wrench was analyzed using a MATLAB script along with the analytical equations from Homeworks 11, 12, and 13. The wrench handle was modeled as a cantilever beam subjected to a lateral force of $P=\frac{600\text{in-lbf}}{24\text{in}}=25\text{lbf}$
+**Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?**
+If my job depended on it, I would start with primary technical authorities such as studying ASME/ISO standards, Machinery's Handbook for machining feeds and drive tolerances, and ASM Handbooks or MMPDS for verified 17-4 PH fatigue and heat-treatment data. I would also collaborate directly with CNC machinists, heat-treat vendors, and alloy suppliers to understand real-world manufacturing limits and warpage before finalizing tolerances. 
 
+**As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?**
+Lifelong learning is essential because undergraduate coursework teaches fundamental physics on idealized problems, whereas materials, manufacturing processes, simulation tools, and industry standards evolve continuously throughout an engineer's career. Without ongoing learning, an engineer risks designing products that are uncompetitive, difficult to manufacture, or unsafe under real-world conditions. I envision approaching continuous learning through project-driven deep dives into primary standards, hands-on mentorship from senior engineers and machinists, and ongoing skill building through professional societies like ASME and targeted technical certifications.
 
-
-
-## Reflection
-lorem ipsum dolor
 
