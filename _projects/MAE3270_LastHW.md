@@ -21,7 +21,7 @@ This assignment pulls together several topics such as materials selection, fract
 ## 1.1 Context
 The baseline design is a uniform M42 tool-steel bar with length L = 16in, width h = 0.45in, and thickness b = 0.50in. The user applies a sideways torque $P=\frac{T}{L}$ at the load point shown below. 
 
-<img src="../../assets/images/WrenchSketch.png" alt="Sketch of Wrench" width="500">
+<img src="../../assets/images/WrenchSketch.png" alt="Sketch of Wrench" width="600">
 
 Figure 1. Sketch of torque wrench and applied torque from MAE 3270, Fall 2026, Last HW, Design Project.
 
@@ -62,16 +62,16 @@ The baseline design was analyzed using a MATLAB script along with the analytical
 Using baseline design CAD geometry and M42 Steel material properties, a static structural analysis was performed through ANSYS Mechanical. A fixed support was created at the wrench head and the force of 37.5lbf was applied to the free end of the wrench handle. The results for total deformation and normal stress in the z-direction at a node near the head were collected. 
 
 **Total Deformation:**
-<img src="../../assets/images/Deformation.png" alt="Total Deformation" width="500">
+<img src="../../assets/images/Deformation.png" alt="Total Deformation" width="600">
 
 Figure 2. Total deformation distribution for the baseline design
 
 **Normal Stress:**
-<img src="../../assets/images/Normal-Stress-full.png" alt="Full Normal Stress" width="500">
+<img src="../../assets/images/Normal-Stress-full.png" alt="Full Normal Stress" width="600">
 
 Figure 3. Normal stress in the z-direction for the baseline design.
 
-<img src="../../assets/images/Normal-Stress.png" alt="Zoomed in Normal Stress" width="500">
+<img src="../../assets/images/Normal-Stress.png" alt="Zoomed in Normal Stress" width="600">
 
 Figure 4. Zoomed in capture of the normal stress in the z-direction for the baseline design at a single node.
 
@@ -113,7 +113,7 @@ The baseline design was then modified to meet all the requirements. MATLAB was u
 The baseline design failed deflection requirement and fracture toughness requirement. Since the deflection can be written in terms of the stress:
 
 $$
-\delta=\frac{2\sigmaL^{2}}{3Eh}
+\delta=\frac{2\sigma L^{2}}{3Eh}
 $$
 
 We can modify the design to meet requirements in 4 different ways:
@@ -138,21 +138,30 @@ The material 17-4PH H1025 Stainless Steel was selected. The material's propertie
 
 17-4PH H1025 Stainless Steel provides over six times higher fracture toughness, high yield and fatigue strength, and inherent corrosion resistance without requiring external plating.
 
-## 2.3 CAD Model
+## 2.4 CAD Model
 A CAD model of the redesigned torque wrench was created with the following new parameters:
 
 | Parameter | Value |
 | :--- | :---: |
-| Length, L | 20.5 in |
+| Length, L | 24 in |
 | Width, h | 0.45 in |
 | Thickness, b | 0.50 in |
 
 **CAD Model:**
+<img src="../../assets/images/CAD.png" alt="CAD Model" width="600">
+
+Figure 5. CAD Model developed in Autodesk Fusion for redesigned torque wrench
 
 
 
-## Results
-lorem ipsum dolor
+
+
+## 2.5 Results
+### 2.5.1 Hand Calculations for Redesigned Model
+The redesigned wrench was analyzed using a MATLAB script along with the analytical equations from Homeworks 11, 12, and 13. The wrench handle was modeled as a cantilever beam subjected to a lateral force of $P=\frac{600\text{in-lbf}}{24\text{in}}=25\text{lbf}$
+
+
+
 
 ## Reflection
 lorem ipsum dolor
