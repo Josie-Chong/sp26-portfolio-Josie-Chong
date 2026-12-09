@@ -12,8 +12,8 @@ This assignment pulls together several topics such as materials selection, fract
 ---
 
 ## Contents
-- [The Baseline Design](#the-baseline-design)
-- [My Design](#my-design)
+- [1. The Baseline Design](#the-baseline-design)
+- [2. My Design](#my-design)
 
 ---
 
@@ -122,6 +122,32 @@ We can modify the design to meet requirements in 4 different ways:
 - **Find a material with a high fracture toughness:** a high $K_{IC}$ is required to handle operating bending stress
 - **Taper the handle width along L:** bending moment drops linearly from 600in-lbf to 0 at the load point, thus there is more deflection and as a result there is also less weight and cost
 - **Optimize the cross section aspect ratio:** (b>h) since with small h, deflection increases and with large b, bending stress comes down to a safe level
+
+## 2.2 Material Selection
+The material 17-4PH H1025 Stainless Steel was selected. The material's properties from Granta EduPack are shown below: 
+
+| Parameter | Value |
+| :--- | :---: |
+| Material | 17-4PH H105 Stainless Steel |
+| Young's modulus | 29.3 Msi |
+| Poisson's ratio | 0.275 |
+| Fracture toughness | 90.2 ksi√in |
+| Fatigue strength | 65.7 ksi |
+| Density | 0.283 lb/in^3 |
+| Cost | 3.18 USD/lb |
+
+17-4PH H1025 Stainless Steel provides over six times higher fracture toughness, high yield and fatigue strength, and inherent corrosion resistance without requiring external plating.
+
+## 2.3 CAD Model
+A CAD model of the redesigned torque wrench was created with the following new parameters:
+
+| Parameter | Value |
+| :--- | :---: |
+| Length, L | 20.5 in |
+| Width, h | 0.45 in |
+| Thickness, b | 0.50 in |
+
+**CAD Model:**
 
 
 
