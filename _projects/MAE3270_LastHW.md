@@ -12,8 +12,8 @@ This assignment pulls together several topics such as materials selection, fract
 ---
 
 ## Contents
-- [1. The Baseline Design](#the-baseline-design)
-- [2. My Design](#my-design)
+- [1. The Baseline Design](#1.-the-baseline-design)
+- [2. My Design](#2.-my-design)
 
 ---
 
