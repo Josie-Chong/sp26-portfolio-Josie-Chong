@@ -215,9 +215,10 @@ Figure 10. Zoomed in capture of the normal stress in the z-direction for the red
 These results confirm that the baseline design pass all the requirements.
 
 ### 2.4.3 Weight, Cost, and Sustainability
-Based on a total volume of 6.44$\text{ in}^3$ and a density of 0.283$\text{ lb/in}^3$, the redesigned wrench weighs 1.82$\text{ lb}$ and costs $5.80 in raw material which reduces material cost by 7.3% compared to the $6.26 M42 Steel baseline despite its longer lever arm.
+Based on a total volume of 6.44$\text{ in}^3$ and a density of 0.283$\text{ lb/in}^3$, the redesigned wrench weighs 1.82$\text{ lb}$ and costs \$5.80 in raw material which reduces material cost by 7.3% compared to the $6.26 M42 Steel baseline despite its longer lever arm.
 
 **Summary of Sustainability:**
+
 | Factor | Result |
 | :--- | :---: |
 | Total weight | 1.82 lb |
