@@ -229,16 +229,20 @@ Based on a total volume of 6.44$\text{ in}^3$ and a density of 0.283$\text{ lb/i
 
 
 ## 2.5 Reflection
-**What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?**
+**1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?**
+
 For commercial production, safety and ergonomics would require chamfering the sharp bar edges, adding an ergonomic non-slip grip at the load point, and including a calibrated deflection scale and socket detent ball so users can safely read applied torque. Environmentally and aesthetically, choosing stainless steel avoids toxic electroplating baths while requiring evaluation of heat-treatment energy, recyclable grip attachment, and a durable bead-blasted or brushed finish with laser-etched markings.
 
-**What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?**
+**2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?**
+
 Fully designing and manufacturing this wrench would require familiarity with governing torque-tool standards for calibration accuracy, overload proof-testing, and fatigue durability. On the engineering side, I would need skills in Geometric Dimensioning and Tolerancing for the 3/8-inch square drive, combined bending-torsion stress analysis, and surface-finish specification to prevent fatigue crack initiation. Finally, bringing the part to production requires Design for Manufacturability, CNC fixturing and toolpath planning for slender bars, heat-treatment distortion control, and activity-based cost modeling.
 
-**Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?**
+**3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?**
+
 If my job depended on it, I would start with primary technical authorities such as studying ASME/ISO standards, Machinery's Handbook for machining feeds and drive tolerances, and ASM Handbooks or MMPDS for verified 17-4 PH fatigue and heat-treatment data. I would also collaborate directly with CNC machinists, heat-treat vendors, and alloy suppliers to understand real-world manufacturing limits and warpage before finalizing tolerances. 
 
-**As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?**
+**4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?**
+
 Lifelong learning is essential because undergraduate coursework teaches fundamental physics on idealized problems, whereas materials, manufacturing processes, simulation tools, and industry standards evolve continuously throughout an engineer's career. Without ongoing learning, an engineer risks designing products that are uncompetitive, difficult to manufacture, or unsafe under real-world conditions. I envision approaching continuous learning through project-driven deep dives into primary standards, hands-on mentorship from senior engineers and machinists, and ongoing skill building through professional societies like ASME and targeted technical certifications.
 
 
